@@ -1,0 +1,14 @@
+{
+  "fps": "30000/1001",
+  "mode": "CFR",
+  "in_frame": 30,
+  "out_frame": 120,
+  "cues": [
+    {"id": "a", "start_ms": 0,    "end_ms": 1001, "text": "Before sunrise."},
+    {"id": "b", "start_ms": 800,  "end_ms": 1500, "text": "The harbor wakes."},
+    {"id": "c", "start_ms": 1510, "end_ms": 1511, "text": "Blink."},
+    {"id": "d", "start_ms": 2002, "end_ms": 3003, "text": "A gull calls."},
+    {"id": "e", "start_ms": 2500, "end_ms": 5005, "text": "The ferry arrives."},
+    {"id": "f", "start_ms": 4004, "end_ms": 4200, "text": "After the cut."}
+  ]
+}
