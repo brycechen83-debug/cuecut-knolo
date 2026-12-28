@@ -4,6 +4,10 @@
 
 A video editor cuts an interview into a short. One caption vanishes, two others overlap. Which line was trimmed away and which was never visible at the source frame rate? CueCut distinguishes these cases on a single constant-rate track. Each finding points to a short English / Chinese rule with a replayable local Knolo query.
 
+> **Optional subtitle timing review · from US$15**  
+> Get a report on missing, trimmed and overlapping captions plus a retimed SRT copy for review. Covers one cut in one SRT file with up to 200 cues at a constant frame rate. CueCut itself is free.  
+> [Request a quote](https://github.com/brycechen83-debug/cuecut-knolo/issues/new?title=Quote%20request%20for%20a%20CueCut%20timing%20review&body=Public%20inquiry%20only.%20Please%20leave%20out%20files%2C%20subtitle%20text%2C%20contact%20details%20and%20payment%20information.%0A%0A-%20Approximate%20number%20of%20cues%20%E2%80%94%20%0A-%20Constant%20frame%20rate%20%E2%80%94%20%0A-%20Number%20of%20cuts%20%E2%80%94%201%0A%0AI%20would%20like%20a%20quote%20for%20a%20timing%20report%20and%20an%20SRT%20review%20copy.%20No%20order%20or%20payment%20is%20authorized%20by%20this%20request.) with just the cue count, frame rate and number of cuts. **Issues are public.** Keep files, dialogue, contact details and payment information private.
+
 ## Try the example offline
 
 Use Python 3.10+ with its standard library. No login, analytics, media upload or model call. The commands below use python3. On Windows the equivalent launcher is py -3.
